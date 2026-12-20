@@ -113,7 +113,7 @@ variable "bundle_certs" {
 variable "key_algorithm" {
   type        = string
   description = "The identifier for the cryptographic algorithm to be used to generate the public key that is associated with the certificate."
-  default     = "RSA2048"
+  default     = "RSA4096"
 
   validation {
     condition     = contains(["RSA2048", "RSA4096", "ECDSA256", "ECDSA384"], var.key_algorithm)
